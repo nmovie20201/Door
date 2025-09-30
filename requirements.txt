@@ -1,0 +1,5 @@
+PyQt6>=6.6
+requests>=2.31.0
+qdarkstyle>=3.1
+pytz>=2023.3
+tqdm>=4.66
